@@ -22,14 +22,6 @@ Pompa ve vanaya ters paralel 1N4007 diyot bağlıdır. 12 V tarafı ESP32'den ay
 | `asama3_blynk` | Blynk uygulaması, darbe ölçümü (1 ms aralıkla) ve bildirim |
 | `asama4_antisok` | Aşama 3 + yumuşak (anti-şok) kapanış ve kaçak algılama |
 
-## Kurulum
-
-1. Arduino IDE'ye ESP32 kart desteğini ve **Blynk** kütüphanesini kur.
-2. `asama3_blynk` ya da `asama4_antisok` klasöründeki `secrets_example.h` dosyasını aynı klasöre **`secrets.h`** adıyla kopyala.
-3. `secrets.h` içine kendi Blynk template ID, token ve Wi-Fi bilgilerini yaz.
-4. Kodu ESP32'ye yükle, Seri Monitör'ü 115200 baud ile aç.
-
-`secrets.h` `.gitignore` içinde olduğu için GitHub'a yüklenmez.
 
 ## Blynk veri akışları
 
